@@ -1,0 +1,1 @@
+This page contains conventions used while developing with NestJs, please respect everything written.
