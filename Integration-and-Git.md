@@ -1,0 +1,1 @@
+This page describes the Integration process, plus Git conventions used in ``TechNovus Morocco 🇲🇦 ``
