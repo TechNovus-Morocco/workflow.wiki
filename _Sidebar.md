@@ -1,1 +1,0 @@
-* [https://github.com/TechNovus-Morocco/workflow/wiki/Front-End](Front End)
