@@ -9,7 +9,7 @@ Like if you have an ``addUserLogic`` and ``ListUsersLogic``. They should be in s
 This helps with avoiding collision, write readable & maintainable code. 
 
 2.**use core module**: The core module is a module that contains the essential components, pipes, services... For the project to work.
-Or some utilities and helpers used across all the project. see also naming core module in [https://github.com/TechNovus-Morocco/workflow/wiki/Front-End#naming-conventions](Naming conventions)
+Or some utilities and helpers used across all the projects. see also naming core module in [Naming conventions](https://github.com/TechNovus-Morocco/workflow/wiki/Front-End#naming-conventions)
 
 
 ## Component structure 
