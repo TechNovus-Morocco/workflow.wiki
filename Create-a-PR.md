@@ -1,0 +1,1 @@
+When a PR is created, make sure that you describe all features implemented in the PR. try to use [gitmoji](https://gitmoji.carloscuesta.me/) 
